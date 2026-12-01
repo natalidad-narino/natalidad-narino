@@ -43,3 +43,25 @@ revisado,id,tipo,estado_http,estado,ultima_modificacion,tamano,detalle
 2026-11-25 03:39 UTC,mapa,archivo,200,sin cambios frente a la copia,,48276,
 2026-11-25 03:39 UTC,bm_fecundidad,api,,no accesible desde el servidor,,,ProxyError
 2026-11-25 03:39 UTC,bm_crecimiento,api,,no accesible desde el servidor,,,ProxyError
+2026-12-01 00:03 UTC,pib_total,archivo,200,sin cambios frente a la copia,"Fri, 03 Jul 2026 18:49:09 GMT",150809,
+2026-12-01 00:03 UTC,pib_actividad,archivo,200,sin cambios frente a la copia,"Fri, 03 Jul 2026 18:49:09 GMT",835339,
+2026-12-01 00:03 UTC,pib_pagina,pagina,200,versión nueva publicada,,,7dc23f710461d879
+2026-12-01 00:03 UTC,pob_2018_2050,archivo,200,sin cambios frente a la copia,"Fri, 08 Aug 2025 21:59:47 GMT",6631115,
+2026-12-01 00:03 UTC,pob_2005_2017,archivo,200,sin cambios frente a la copia,"Fri, 08 Aug 2025 21:59:47 GMT",2414196,
+2026-12-01 00:03 UTC,fecundidad,archivo,200,sin cambios frente a la copia,"Wed, 30 Jul 2025 21:49:19 GMT",690050,
+2026-12-01 00:03 UTC,geih_departamentos,archivo,200,sin cambios frente a la copia,"Wed, 15 Apr 2026 18:58:03 GMT",1230848,
+2026-12-01 00:03 UTC,geih_informalidad,archivo,200,sin cambios frente a la copia,"Wed, 12 Feb 2025 18:44:24 GMT",1431142,
+2026-12-01 00:03 UTC,mapa,archivo,200,sin cambios frente a la copia,,48276,
+2026-12-01 00:03 UTC,bm_fecundidad,api,200,versión nueva publicada,2024,,
+2026-12-01 00:03 UTC,bm_crecimiento,api,200,versión nueva publicada,2025,,
+2026-12-01 00:05 UTC,pib_total,archivo,200,sin cambios frente a la copia,"Fri, 03 Jul 2026 18:49:09 GMT",150809,
+2026-12-01 00:05 UTC,pib_actividad,archivo,200,sin cambios frente a la copia,"Fri, 03 Jul 2026 18:49:09 GMT",835339,
+2026-12-01 00:05 UTC,pib_pagina,pagina,200,sin cambios,,,7dc23f710461d879
+2026-12-01 00:05 UTC,pob_2018_2050,archivo,200,sin cambios frente a la copia,"Fri, 08 Aug 2025 21:59:47 GMT",6631115,
+2026-12-01 00:05 UTC,pob_2005_2017,archivo,200,sin cambios frente a la copia,"Fri, 08 Aug 2025 21:59:47 GMT",2414196,
+2026-12-01 00:05 UTC,fecundidad,archivo,200,sin cambios frente a la copia,"Wed, 30 Jul 2025 21:49:19 GMT",690050,
+2026-12-01 00:05 UTC,geih_departamentos,archivo,200,sin cambios frente a la copia,"Wed, 15 Apr 2026 18:58:03 GMT",1230848,
+2026-12-01 00:05 UTC,geih_informalidad,archivo,200,sin cambios frente a la copia,"Wed, 12 Feb 2025 18:44:24 GMT",1431142,
+2026-12-01 00:05 UTC,mapa,archivo,200,sin cambios frente a la copia,,48276,
+2026-12-01 00:05 UTC,bm_fecundidad,api,200,sin cambios,2024,,
+2026-12-01 00:05 UTC,bm_crecimiento,api,200,sin cambios,2025,,
